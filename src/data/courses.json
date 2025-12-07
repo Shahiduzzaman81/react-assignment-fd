@@ -1,0 +1,130 @@
+{
+  "courses": [
+    {
+      "id": 1,
+      "title": "Complete React Developer Course",
+      "instructor": "John Doe",
+      "description": "Master React with hooks, context, and advanced patterns. Learn to build modern web applications with React 19.",
+      "thumbnail": "https://images.unsplash.com/photo-1633356122544-f134324a6cee?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80",
+      "rating": 4.8,
+      "reviews": 1254,
+      "students": 15000,
+      "duration": "42 hours",
+      "price": 89.99,
+      "tags": ["React", "JavaScript", "Frontend", "Web Development"],
+      "prerequisites": ["Basic HTML", "Basic JavaScript", "CSS Fundamentals"],
+      "learningOutcomes": [
+        "Build modern React applications with Hooks",
+        "Understand React Context and State Management",
+        "Implement routing and authentication",
+        "Deploy React apps to production",
+        "Optimize React application performance"
+      ]
+    },
+    {
+      "id": 2,
+      "title": "Node.js & Express Backend Development",
+      "instructor": "Jane Smith",
+      "description": "Build scalable backend APIs with Node.js and Express. Learn REST API design, authentication, and database integration.",
+      "thumbnail": "https://images.unsplash.com/photo-1627398242454-45a1465c2479?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80",
+      "rating": 4.7,
+      "reviews": 987,
+      "students": 12000,
+      "duration": "36 hours",
+      "price": 79.99,
+      "tags": ["Node.js", "Express", "Backend", "API", "JavaScript"],
+      "prerequisites": ["JavaScript", "Basic HTTP", "Command Line Basics"],
+      "learningOutcomes": [
+        "Build RESTful APIs with Express.js",
+        "Implement JWT authentication and authorization",
+        "Connect to MongoDB and SQL databases",
+        "Deploy Node.js applications to cloud",
+        "Write unit tests for backend services"
+      ]
+    },
+    {
+      "id": 3,
+      "title": "Modern JavaScript ES6+ Mastery",
+      "instructor": "Alex Johnson",
+      "description": "Master modern JavaScript features including ES6+, async/await, modules, and functional programming.",
+      "thumbnail": "https://images.unsplash.com/photo-1627398242454-45a1465c2479?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80",
+      "rating": 4.9,
+      "reviews": 2103,
+      "students": 25000,
+      "duration": "28 hours",
+      "price": 69.99,
+      "tags": ["JavaScript", "ES6", "Programming", "Web Development"],
+      "prerequisites": ["Basic Programming Concepts"],
+      "learningOutcomes": [
+        "Master ES6+ features including arrow functions, destructuring",
+        "Understand async/await and Promises",
+        "Learn functional programming concepts",
+        "Work with JavaScript modules",
+        "Debug and optimize JavaScript code"
+      ]
+    },
+    {
+      "id": 4,
+      "title": "Full-Stack MERN Development",
+      "instructor": "Sarah Williams",
+      "description": "Build complete full-stack applications with MongoDB, Express, React, and Node.js.",
+      "thumbnail": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80",
+      "rating": 4.8,
+      "reviews": 1567,
+      "students": 18000,
+      "duration": "50 hours",
+      "price": 99.99,
+      "tags": ["MERN", "Full-Stack", "React", "Node.js", "MongoDB"],
+      "prerequisites": ["Basic JavaScript", "HTML/CSS", "Command Line"],
+      "learningOutcomes": [
+        "Build complete MERN stack applications",
+        "Implement user authentication and authorization",
+        "Connect React frontend to Node.js backend",
+        "Deploy full-stack applications",
+        "Handle file uploads and real-time features"
+      ]
+    },
+    {
+      "id": 5,
+      "title": "UI/UX Design for Developers",
+      "instructor": "Michael Chen",
+      "description": "Learn UI/UX design principles and create beautiful, user-friendly interfaces.",
+      "thumbnail": "https://images.unsplash.com/photo-1561070791-2526d30994b5?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80",
+      "rating": 4.6,
+      "reviews": 843,
+      "students": 9500,
+      "duration": "24 hours",
+      "price": 59.99,
+      "tags": ["UI/UX", "Design", "Figma", "Prototyping"],
+      "prerequisites": ["Basic Design Sense", "Computer Literacy"],
+      "learningOutcomes": [
+        "Understand UI/UX design principles",
+        "Create wireframes and prototypes",
+        "Design responsive and accessible interfaces",
+        "Use Figma for design projects",
+        "Conduct user research and testing"
+      ]
+    },
+    {
+      "id": 6,
+      "title": "DevOps & Docker for Beginners",
+      "instructor": "Robert Davis",
+      "description": "Learn Docker, CI/CD, and DevOps practices to deploy and manage applications efficiently.",
+      "thumbnail": "https://images.unsplash.com/photo-1627398242454-45a1465c2479?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80",
+      "rating": 4.7,
+      "reviews": 921,
+      "students": 11000,
+      "duration": "32 hours",
+      "price": 74.99,
+      "tags": ["DevOps", "Docker", "CI/CD", "Deployment"],
+      "prerequisites": ["Basic Command Line", "Git Fundamentals"],
+      "learningOutcomes": [
+        "Containerize applications with Docker",
+        "Set up CI/CD pipelines",
+        "Deploy applications to cloud platforms",
+        "Monitor and scale applications",
+        "Implement infrastructure as code"
+      ]
+    }
+  ]
+}
